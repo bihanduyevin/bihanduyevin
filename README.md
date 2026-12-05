@@ -12,7 +12,7 @@
   <a href="https://www.instagram.com/bihanduyevin/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.facebook.com/share/1CVnHTHp7f/">
+  <a href="https://www.facebook.com/bihanduyevin/">
     <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
   <a href="https://x.com/bihanduyevin">
