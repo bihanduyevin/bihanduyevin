@@ -1,6 +1,6 @@
 <!-- Cyber-Dark Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0891b2&height=210&section=header&text=Bihandu%20Yevin&fontSize=54&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=%3CHello%20W!%2F%3E%20%E2%80%A2%20AI%20%26%20Tech%20Enthusiast%20%E2%80%A2%20CS%20Explorer%20%40%20UoM&descSize=16&descAlignY=58" width="100%" alt="Bihandu Yevin Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0891b2&height=210&section=header&text=Bihandu%20Yevin&fontSize=54&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=Hello%20World%20%E2%80%A2%20AI%20%2B%20Tech%20Enthusiast%20%E2%80%A2%20CS%20Explorer%20%40%20UoM&descSize=16&descAlignY=58" width="100%" alt="Bihandu Yevin Banner" />
 </p>
 
 <!-- Animated Typing Subtitle -->
@@ -168,5 +168,5 @@ const bihandu = {
 
 <!-- Cyber-Dark Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:1e1b4b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:1e1b4b,100:0f172a&height=120&section=footer" width="100%" alt="Footer Wave" />
 </p>
